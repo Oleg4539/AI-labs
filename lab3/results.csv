@@ -1,0 +1,8 @@
+﻿experiment,variant,metric,value,elapsed_sec,parameters,details
+mini-GPT,minigpt_v1,best_val_loss,5.033409357070923,24.75684299999557,168308,"context=64; embed=64; heads=4; layers=2; batch=16; iters=600; eval_interval=100; prompt=Українська мова; generated=Українська мовачумо-, адливинарна ви дого одіти в сПомні. Д дисув, щоменренчолонапе д�ех."
+mini-GPT,minigpt_v2,best_val_loss,4.5637471079826355,51.257302099998924,440564,context=96; embed=96; heads=4; layers=3; batch=12; iters=600; eval_interval=100; prompt=Українська мова; generated=Українська мовайдити навної абоні засраєю непачю та в визнадогомого гіментваходутала. Кову відмох оропанілів.Почу на
+mini-GPT,minigpt_v1_eval5,best_val_loss,5.033409357070923,28.418811700001243,168308,"context=64; embed=64; heads=4; layers=2; batch=16; iters=600; eval_interval=20; prompt=Українська мова; generated=Українська мовачумо-, адливинарна ви дого одіти в сПомні. Д дисув, щоменренчолонапе д�ех."
+sentiment analysis,cardiffnlp/twitter-xlm-roberta-base-sentiment,test_accuracy,1.0,0.1778368999948725,278045955,default threshold=0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
+sentiment analysis,cardiffnlp/twitter-xlm-roberta-base-sentiment,test_accuracy,1.0,0.1778368999948725,278045955,validation-selected threshold=+0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
+sentiment analysis,Horizon-Labs/multilingual-sentiment-small,test_accuracy,1.0,0.12108989999978803,140642691,default threshold=0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
+sentiment analysis,Horizon-Labs/multilingual-sentiment-small,test_accuracy,1.0,0.12108989999978803,140642691,validation-selected threshold=+0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9

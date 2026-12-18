@@ -2,3 +2,4 @@
 __pycache__/
 *.safetensors
 bert-mrpc*/
+lab6/ztu_pdfs/

@@ -1,8 +1,16 @@
-﻿experiment,variant,metric,value,elapsed_sec,parameters,details
-mini-GPT,minigpt_v1,best_val_loss,5.033409357070923,24.75684299999557,168308,"context=64; embed=64; heads=4; layers=2; batch=16; iters=600; eval_interval=100; prompt=Українська мова; generated=Українська мовачумо-, адливинарна ви дого одіти в сПомні. Д дисув, щоменренчолонапе д�ех."
-mini-GPT,minigpt_v2,best_val_loss,4.5637471079826355,51.257302099998924,440564,context=96; embed=96; heads=4; layers=3; batch=12; iters=600; eval_interval=100; prompt=Українська мова; generated=Українська мовайдити навної абоні засраєю непачю та в визнадогомого гіментваходутала. Кову відмох оропанілів.Почу на
-mini-GPT,minigpt_v1_eval5,best_val_loss,5.033409357070923,28.418811700001243,168308,"context=64; embed=64; heads=4; layers=2; batch=16; iters=600; eval_interval=20; prompt=Українська мова; generated=Українська мовачумо-, адливинарна ви дого одіти в сПомні. Д дисув, щоменренчолонапе д�ех."
-sentiment analysis,cardiffnlp/twitter-xlm-roberta-base-sentiment,test_accuracy,1.0,0.1778368999948725,278045955,default threshold=0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
-sentiment analysis,cardiffnlp/twitter-xlm-roberta-base-sentiment,test_accuracy,1.0,0.1778368999948725,278045955,validation-selected threshold=+0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
-sentiment analysis,Horizon-Labs/multilingual-sentiment-small,test_accuracy,1.0,0.12108989999978803,140642691,default threshold=0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
-sentiment analysis,Horizon-Labs/multilingual-sentiment-small,test_accuracy,1.0,0.12108989999978803,140642691,validation-selected threshold=+0.00; validation_accuracy=1.0; threshold=0.0; n_validation=9; n_test=9
+section,name,metric,value,params,seconds,notes
+3_minigpt,minigpt_v1,best_val_loss,5.7943,2460224,471.6,"зміна=база; best_iter=2499; vocab=8000; dataset=podarok/kobza-cleaned-ua; prompt=Сьогодні в Україні; generated=Сьогодні в Україні"" в компанії"". Рацьк – в останній момент, у м.Ясперса в хвласній, які на паністан, з посиланням на розібраному вигляді."
+3_minigpt,minigpt_v2,best_val_loss,5.7182,2856000,676.0,"зміна={'n_layers': 4}; best_iter=2499; vocab=8000; dataset=podarok/kobza-cleaned-ua; prompt=Сьогодні в Україні; generated=Сьогодні в Україні. І не збирають проявити в суспільстві? І ось і ви хочете впевнені, коли, ні на цей виба, ні свої в них, і ми в свою чергу, з ними, "
+3_minigpt,minigpt_v3,best_val_loss,5.7753,2468416,1038.7,"зміна={'context_len': 128}; best_iter=2499; vocab=8000; dataset=podarok/kobza-cleaned-ua; prompt=Сьогодні в Україні; generated=Сьогодні в Україні. І зйомки на сайті і в московія. Ярослава та в районі на Луганщині, які були визнані під час обговорення та інші об’ятузі."
+5_sentiment,cardiffnlp/twitter-xlm-roberta-base-sentiment,macro_f1,0.85,278000000,0.58,accuracy=0.85; accuracy_hard=0.7; rule=p_pos-p_neg>0; n=40
+5_sentiment,tabularisai/multilingual-sentiment-analysis,macro_f1,0.71,135300000,0.33,accuracy=0.725; accuracy_hard=0.5; rule=p_pos-p_neg>0; n=40
+5_sentiment,Horizon-Labs/multilingual-sentiment-small,macro_f1,0.925,140600000,0.43,accuracy=0.925; accuracy_hard=0.9; rule=p_pos-p_neg>0; n=40
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos−p_neg=0.0,macro_f1,0.925,,,accuracy=0.925; accuracy_hard=0.9
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos−p_neg=-0.3,macro_f1,0.925,,,accuracy=0.925; accuracy_hard=0.9
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos−p_neg=0.3,macro_f1,0.819,,,accuracy=0.825; accuracy_hard=0.7
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos−p_neg=0.6,macro_f1,0.763,,,accuracy=0.775; accuracy_hard=0.65
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | нейтральне → негатив=True,macro_f1,0.819,,,accuracy=0.825; accuracy_hard=0.7
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | argmax=None,macro_f1,0.819,,,accuracy=0.825; accuracy_hard=0.7
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos=0.3,macro_f1,0.847,,,accuracy=0.85; accuracy_hard=0.75
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos=0.5,macro_f1,0.819,,,accuracy=0.825; accuracy_hard=0.7
+5_sentiment,Horizon-Labs/multilingual-sentiment-small | поріг p_pos=0.7,macro_f1,0.763,,,accuracy=0.775; accuracy_hard=0.65

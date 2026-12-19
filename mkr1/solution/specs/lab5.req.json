@@ -1,0 +1,399 @@
+{
+ "spec": "lab5.md",
+ "spec_sha": "33110629b3ca",
+ "llm": true,
+ "requirements": [
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab5/01_bert_head.ipynb",
+   "target": "/lab5/01_bert_head.ipynb",
+   "source": "regex",
+   "n": 1
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab5/02_chat_templates.ipynb",
+   "target": "/lab5/02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 2
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab5/03_sft_lora.ipynb",
+   "target": "/lab5/03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 3
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab5/ft_project.ipynb",
+   "target": "/lab5/ft_project.ipynb",
+   "source": "regex",
+   "n": 4
+  },
+  {
+   "id": "з.0.1.1",
+   "kind": "task",
+   "text": "Додати відповіді на теоретичні питання 1–10 до демо-ноутбука 01_bert_head.ipynb",
+   "target": "01_bert_head.ipynb",
+   "source": "llm",
+   "n": 5
+  },
+  {
+   "id": "з.0.1.2",
+   "kind": "task",
+   "text": "Додати відповіді на теоретичні питання 11–21 до демо-ноутбука 02_chat_templates.ipynb",
+   "target": "02_chat_templates.ipynb",
+   "source": "llm",
+   "n": 6
+  },
+  {
+   "id": "з.0.1.3",
+   "kind": "task",
+   "text": "Додати відповіді на теоретичні питання 22–30 до демо-ноутбука 03_sft_lora.ipynb",
+   "target": "03_sft_lora.ipynb",
+   "source": "llm",
+   "n": 7
+  },
+  {
+   "id": "з.2",
+   "kind": "task",
+   "text": "Виконати всі клітинки в демо-ноутбуків у Google Colab",
+   "target": "",
+   "source": "llm",
+   "n": 8
+  },
+  {
+   "id": "з.1.6",
+   "kind": "report",
+   "text": "Додати звіт про власне донавчання до окремої секції в ноутбукі  ft_project.ipynb",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 9
+  },
+  {
+   "id": "з.1.1",
+   "kind": "report",
+   "text": "Описати задачу та її практичне використання: хто користувач, що подається на вхід, що має бути на виході, чому потрібне донавчання, а не промпт чи RAG",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 10
+  },
+  {
+   "id": "з.1.2",
+   "kind": "report",
+   "text": "Обґрунтувати вибір моделі (base/instruct, розмір) та датасету (джерело, ліцензія, кількість прикладів, формат) з прикладами",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 11
+  },
+  {
+   "id": "з.1.3",
+   "kind": "report",
+   "text": "Оберіть метрику для задачі та оцінити модель до донавчання: для LLM — найкращим промптом, для класифікатора — порівняння з базовим рівнем (наприклад, «завжди найчастіший клас»), навести 5–10 прикладів відповідей",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 12
+  },
+  {
+   "id": "з.1.4",
+   "kind": "report",
+   "text": "Пояснити вибір методу донавчання (класичне донавчання, SFT з LoRA, DPO тощо) та гіперпараметри (learning rate, кількість кроків, розмір батча, для LoRA — r, lora_alpha), показати графік/таблицю training/validation loss, тривалість тренування, пікову пам’ять GPU, пояснити, якщо було виявлено перенавч",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 13
+  },
+  {
+   "id": "з.1.5",
+   "kind": "report",
+   "text": "Порівняти модель до і після донавчання на тестовому наборі, проаналізувати помилки донавченої моделі: які приклади вона розв’язує неправильно і чому, для LLM — перевірити відповіді на загальні запити поза задачею",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 14
+  },
+  {
+   "id": "з.1.6",
+   "kind": "report",
+   "text": "Звіт з виконаними пунктами 1.1–1.5 у вигляді відповідних розділів, включаючи задачу, модель, метрику, метод донавчання, результати та аналіз помилок",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 15
+  },
+  {
+   "id": "з.1.1",
+   "kind": "task",
+   "text": "Додати відповіді до питань 1–10 у новій секції до `01_bert_head.ipynb`",
+   "target": "01_bert_head.ipynb",
+   "source": "llm",
+   "n": 16
+  },
+  {
+   "id": "з.1.2",
+   "kind": "task",
+   "text": "Додати відповіді до питань 11–21 у новій секції до `02_chat_templates.ipynb`",
+   "target": "02_chat_templates.ipynb",
+   "source": "llm",
+   "n": 17
+  },
+  {
+   "id": "з.1.3",
+   "kind": "task",
+   "text": "Додати відповіді до питань 22–30 у новій секції до `03_sft_lora.ipynb`",
+   "target": "03_sft_lora.ipynb",
+   "source": "llm",
+   "n": 18
+  },
+  {
+   "id": "з.2",
+   "kind": "task",
+   "text": "У `ft_project.ipynb` виконати всі клітинки та додати звіт до 1.6 окремою секцією",
+   "target": "ft_project.ipynb",
+   "source": "llm",
+   "n": 19
+  },
+  {
+   "id": "п.1",
+   "kind": "question",
+   "text": "Як довго виконувалися клітинки ноутбуку `01_bert_head`? Чи були проблеми з запуском, які?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 20
+  },
+  {
+   "id": "п.2",
+   "kind": "question",
+   "text": "Як Ви розумієте, що таке токен `[CLS]`? Яким чином він виконує свою функцію?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 21
+  },
+  {
+   "id": "п.3",
+   "kind": "question",
+   "text": "Яке пряме застосування базової моделі bert-base-uncased?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 22
+  },
+  {
+   "id": "п.4",
+   "kind": "question",
+   "text": "Як Ви вважаєте, чи варто боротися (і якщо так, то яким чином) з проявами сексизму LLM-моделей?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 23
+  },
+  {
+   "id": "п.5",
+   "kind": "question",
+   "text": "Для чого в секції \"Токенізація пари речень\" виводяться числа 0 і 1?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 24
+  },
+  {
+   "id": "п.6",
+   "kind": "question",
+   "text": "Що позначають числа 768 і 2, що виводяться після завантаження `AutoModelForSequenceClassification.from_pretrained()`?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 25
+  },
+  {
+   "id": "п.7",
+   "kind": "question",
+   "text": "Те що в кістяку (backbone) набагато більше параметрів ніж в голові, це добре чи погано в нашому випадку?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 26
+  },
+  {
+   "id": "п.8",
+   "kind": "question",
+   "text": "Що саме вимірюється за допомогою метрик accuracy & F1 в `01_bert_head`?",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 27
+  },
+  {
+   "id": "п.9",
+   "kind": "question",
+   "text": "Збільшіть кількість епох тренування в `01_bert_head`, покажіть (скопіювавши результати) що відбувається і чому.",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 28
+  },
+  {
+   "id": "п.10",
+   "kind": "question",
+   "text": "Додайте ще 4 перевірки на власних даних в пункті 4 в `01_bert_head`.",
+   "target": "01_bert_head.ipynb",
+   "source": "regex",
+   "n": 29
+  },
+  {
+   "id": "п.11",
+   "kind": "question",
+   "text": "Як довго виконувалися клітинки ноутбуку `02_chat_templates`? Чи були проблеми з запуском, які?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 30
+  },
+  {
+   "id": "п.12",
+   "kind": "question",
+   "text": "Для чого змінювати параметр `add_generation_prompt` в методі `apply_chat_template()` при використанні моделі? Як по згенерованим розмовам можна дізнатися значення цього параметру, яке було задано при виклику метода?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 31
+  },
+  {
+   "id": "п.13",
+   "kind": "question",
+   "text": "Чим відрізняються ролі `system` від `assistant` в шаблонах розмов?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 32
+  },
+  {
+   "id": "п.14",
+   "kind": "question",
+   "text": "Прокоментуйте вивід даних в секції 2 «Як шаблон розмови форматує діалог». Які секції було додано шаблонізатором розмов і для чого?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 33
+  },
+  {
+   "id": "п.15",
+   "kind": "question",
+   "text": "Прокоментуйте різницю між Base і Instruct, проглянувши вивід в секції 3.",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 34
+  },
+  {
+   "id": "п.16",
+   "kind": "question",
+   "text": "Чому в режимі `/think` при генерації було передано параметр `max_new_tokens=300`?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 35
+  },
+  {
+   "id": "п.17",
+   "kind": "question",
+   "text": "Чи впоралася модель з математичними задачами? Який би режим генерації Ви обрали для себе, якщо б Вам потрібна була допомога?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 36
+  },
+  {
+   "id": "п.18",
+   "kind": "question",
+   "text": "Які відмінності в шаблонах розмов Ви помітили в секції 5?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 37
+  },
+  {
+   "id": "п.19",
+   "kind": "question",
+   "text": "Для чого нам потрібно знати про шаблони розмов, якщо ми хочемо донавчити модель за допомогою SFT?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 38
+  },
+  {
+   "id": "п.20",
+   "kind": "question",
+   "text": "З яких даних було побудовано датасет `HuggingFaceTB/smoltalk2`?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 39
+  },
+  {
+   "id": "п.21",
+   "kind": "question",
+   "text": "Які модифікації даних відбуваються в секції \"Перетворення власного датасету у формат messages\"?",
+   "target": "02_chat_templates.ipynb",
+   "source": "regex",
+   "n": 40
+  },
+  {
+   "id": "п.22",
+   "kind": "question",
+   "text": "Як довго виконувалися клітинки ноутбуку `03_sft_lora`? Чи були проблеми з запуском, які?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 41
+  },
+  {
+   "id": "п.23",
+   "kind": "question",
+   "text": "Прокоментуйте вивід \"Памʼять GPU після завантаження\". Чи очікуваним для Вас є результат?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 42
+  },
+  {
+   "id": "п.24",
+   "kind": "question",
+   "text": "Що робить рядок `with torch.no_grad()` у функції `classify()`?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 43
+  },
+  {
+   "id": "п.25",
+   "kind": "question",
+   "text": "Для чого у `classify()` задано `do_sample=False`?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 44
+  },
+  {
+   "id": "п.26",
+   "kind": "question",
+   "text": "В демо 1 було натреновано класифікатор з базової моделі за допомогою заміни голови. В демо 3 в ході інференсу моделі також відбувається класифікація звернень. Чому не можна застосувати такий же підхід?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 45
+  },
+  {
+   "id": "п.27",
+   "kind": "question",
+   "text": "Порівняйте кількість токенів короткого й детального промпту (розділ 2). Як ця різниця вплине на вартість обробки 10 000 звернень на день?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 46
+  },
+  {
+   "id": "п.28",
+   "kind": "question",
+   "text": "Для чого в датасеті задано колонку `chat_template_kwargs` з `enable_thinking=False`? Що, на Вашу думку, сталося б із моделлю, якби її донавчали на цих прикладах у режимі `/think`?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 47
+  },
+  {
+   "id": "п.29",
+   "kind": "question",
+   "text": "Що означає параметр `assistant_only_loss=True`? На яких токенах модель вчилася б без нього і чим це погано для нашої задачі?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 48
+  },
+  {
+   "id": "п.30",
+   "kind": "question",
+   "text": "Порівняйте LoRA і QLoRA за пам'яттю, часом тренування і якістю (розділ 9). У яких випадках Ви обрали б QLoRA?",
+   "target": "03_sft_lora.ipynb",
+   "source": "regex",
+   "n": 49
+  }
+ ]
+}

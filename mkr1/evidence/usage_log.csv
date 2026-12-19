@@ -1,0 +1,7 @@
+run,spec,model,seconds,llm_calls,tokens,requirements,done,partial,missing,review,missing_files,extra_files,nb_unexecuted
+20261218-212137_lab5_old,lab5.md,qwen3-4b-instruct-2507,888,49,168450,45,37,5,3,0,0,7,55
+20261218-213552_lab5_new,lab5.md,qwen3-4b-instruct-2507,854,46,172540,45,33,2,0,10,0,0,0
+20261218-215039_lab6_old,lab6.md,qwen3-4b-instruct-2507,887,49,160876,45,33,6,1,5,0,23,58
+20261218-220445_lab6_new,lab6.md,qwen3-4b-instruct-2507,846,45,168576,45,43,1,0,1,0,14,0
+20261218-222339_lab2_old,lab2.md,qwen3-4b-instruct-2507,1134,51,205654,46,39,5,0,2,0,8,0
+20261218-223907_lab2_new,lab2.md,qwen3-4b-instruct-2507,927,46,194977,46,37,5,0,4,0,4,0

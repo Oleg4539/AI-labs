@@ -1,0 +1,479 @@
+{
+ "spec": "lab3.md",
+ "spec_sha": "59d2753d5a7b",
+ "llm": true,
+ "requirements": [
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/transformers_demo.ipynb",
+   "target": "/lab3/transformers_demo.ipynb",
+   "source": "regex",
+   "n": 1
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/transformers_task.ipynb",
+   "target": "/lab3/transformers_task.ipynb",
+   "source": "regex",
+   "n": 2
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/models/minigpt_v1.pt",
+   "target": "/lab3/models/minigpt_v1.pt",
+   "source": "regex",
+   "n": 3
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/models/minigpt_v2.pt",
+   "target": "/lab3/models/minigpt_v2.pt",
+   "source": "regex",
+   "n": 4
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/runs/*",
+   "target": "/lab3/runs/*",
+   "source": "regex",
+   "n": 5
+  },
+  {
+   "id": "struct",
+   "kind": "file",
+   "text": "Файл/тека за структурою: /lab3/results.csv",
+   "target": "/lab3/results.csv",
+   "source": "regex",
+   "n": 6
+  },
+  {
+   "id": "з.0.1",
+   "kind": "task",
+   "text": "Опрацювати демо-ноутбук лекції 4 та відповідати на теоретичні питання, використовуючи код, якщо потрібно",
+   "target": "transformers_demo.ipynb",
+   "source": "llm",
+   "n": 7
+  },
+  {
+   "id": "з.1.1",
+   "kind": "task",
+   "text": "Пояснити, що б змінилось (і що б зламалось), якби в BPE-токенізації передавали один суцільний рядок замість списку окремих віршів",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 8
+  },
+  {
+   "id": "з.2.1",
+   "kind": "task",
+   "text": "Пояснити сутність кожного етапу токенізації (з див. туторіалу по токенізації)",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 9
+  },
+  {
+   "id": "з.2.1.3",
+   "kind": "task",
+   "text": "Пояснити, чому зменшення VOCAB_SIZE не підвищує частки <unk>, але впливає на довжину закодованих послідовностей",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 10
+  },
+  {
+   "id": "з.2.2",
+   "kind": "task",
+   "text": "Пояснити, чому відсутність токена <eos> між віршами призводить до помилок під час тренування mini-GPT",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 11
+  },
+  {
+   "id": "з.2.3",
+   "kind": "task",
+   "text": "Пояснити формат і зміст елементів тензорів train_data та val_data",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 12
+  },
+  {
+   "id": "з.3.2",
+   "kind": "task",
+   "text": "Додати ассерти для перевірки відповідності частин випадкового батчу",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 13
+  },
+  {
+   "id": "з.3.3",
+   "kind": "task",
+   "text": "Пояснити, чому використовується нижньотрикутна маска, а не верхньотрикутна, і як впливає відсутність маски на генерацію",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 14
+  },
+  {
+   "id": "з.3.10",
+   "kind": "task",
+   "text": "Пояснити, коли чекпоінти з найкращим val_loss і останнім збігаються, і визначити цей випадок на основі кривої навчання",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 15
+  },
+  {
+   "id": "з.10",
+   "kind": "task",
+   "text": "Зменшити EVAL_INTERVAL у 5 разів, перевірити гладкість кривої навчання та оцінити витрати часу на виклики estimate_loss",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 16
+  },
+  {
+   "id": "з.11",
+   "kind": "task",
+   "text": "Пояснити математичний вплив температури на логіти перед softmax та чому при високій температурі текст стає випадковим",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 17
+  },
+  {
+   "id": "з.12",
+   "kind": "task",
+   "text": "Пояснити, за що відповідає параметр top_p",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 18
+  },
+  {
+   "id": "з.13",
+   "kind": "task",
+   "text": "Змінити enable_thinking з False на True та прокоментувати зміни у результаті генерації",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 19
+  },
+  {
+   "id": "з.1.2",
+   "kind": "report",
+   "text": "Знайти свій українськомовний датасет, достатній за обсягом для mini-GPT, і описати його жанр та епоху",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 20
+  },
+  {
+   "id": "з.1.3",
+   "kind": "report",
+   "text": "Описати, як було оброблено датасет (наприклад, пачками, з використанням streaming)",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 21
+  },
+  {
+   "id": "з.2.2",
+   "kind": "report",
+   "text": "Порівняти результати тренування BPE, WordPiece, Unigram на своєму датасеті",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 22
+  },
+  {
+   "id": "з.1.1",
+   "kind": "report",
+   "text": "Порівняння трьох токенізаторів за розміром словника, кількістю токенів на зразку та виходом на обраних словах з частотним і рідкісним варіантами",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 23
+  },
+  {
+   "id": "з.3.1.1",
+   "kind": "task",
+   "text": "Завантажити датасет і зберегти текстову колонку як corpus_text",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 24
+  },
+  {
+   "id": "з.3.1.2",
+   "kind": "task",
+   "text": "Натренувати токенізатор на своєму корпусі, кодуючи пачками для великих датасетів та додавши <eos> між документами",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 25
+  },
+  {
+   "id": "з.3.1.3",
+   "kind": "task",
+   "text": "Спліт train/val датасету",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 26
+  },
+  {
+   "id": "з.3.2",
+   "kind": "task",
+   "text": "Тренувати щонайменше два варіанти моделі з різними параметрами (VOCAB_SIZE, CONTEXT_LEN, N_LAYERS, N_HEADS, MAX_ITERS)",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 27
+  },
+  {
+   "id": "з.3.2.1",
+   "kind": "report",
+   "text": "Логувати кожен варіант моделі в окремій підпапці TensorBoard з осмисленою назвою",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 28
+  },
+  {
+   "id": "з.3.3",
+   "kind": "report",
+   "text": "Генерація на найкращому за val_loss чекпоінті для кожного варіанта з одного промпта",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 29
+  },
+  {
+   "id": "з.3.3.1",
+   "kind": "report",
+   "text": "Коротке письмове висновки: який варіант кращий за val_loss та які параметри вплинули на якість генерації",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 30
+  },
+  {
+   "id": "з.1.1",
+   "kind": "task",
+   "text": "Зберегти чекпоінти mini-GPT та інші необхідні файли на диск",
+   "target": "",
+   "source": "llm",
+   "n": 31
+  },
+  {
+   "id": "з.2.1",
+   "kind": "task",
+   "text": "Видалити великі об'єкти (моделі, оптимізатори, даних) та звільнити пам'ять за допомогою gc.collect та torch.cuda.empty_cache",
+   "target": "",
+   "source": "llm",
+   "n": 32
+  },
+  {
+   "id": "з.2.2",
+   "kind": "task",
+   "text": "Перевірити, чи звільнилась пам'ять за допомогою індикатора RAM/GPU в інтерфейсі",
+   "target": "transformers_demo.ipynb",
+   "source": "llm",
+   "n": 33
+  },
+  {
+   "id": "з.4.1",
+   "kind": "task",
+   "text": "Повторити всі 6 NLP задач з українськими прикладами замість англійських",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 34
+  },
+  {
+   "id": "з.5.1",
+   "kind": "task",
+   "text": "Обрати одну задачу та метрику з таблиці для порівняння моделей",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 35
+  },
+  {
+   "id": "з.5.2",
+   "kind": "task",
+   "text": "Порівняти мінимум дві моделі на однакових вхідних прикладах за метрикою, швидкістю інференсу та розміром",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 36
+  },
+  {
+   "id": "з.5.3",
+   "kind": "task",
+   "text": "Поекспериментувати з налаштуваннями моделей для вирішення обраної задачі",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 37
+  },
+  {
+   "id": "з.6.1",
+   "kind": "task",
+   "text": "Побудувати Gradio-застосунок на основі готової моделі з розділів 4-5, який реально запускається і демонструє конкретну користувацьку цінність",
+   "target": "transformers_demo.ipynb",
+   "source": "llm",
+   "n": 38
+  },
+  {
+   "id": "з.6.2",
+   "kind": "report",
+   "text": "У короткому письмовому вигляді вказати модель, комбінацію налаштувань, що дала найкращий результат, та вплив налаштувань на метрику",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 39
+  },
+  {
+   "id": "з.6.3",
+   "kind": "task",
+   "text": "Виконати експерименти з налаштуваннями моделі (temperature/top-p/top-k/поріг впевненості) і звести результати в таблицю з моделлю × налаштування × метрика",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 40
+  },
+  {
+   "id": "з.6.4",
+   "kind": "task",
+   "text": "Демо-ноутбук має містити всі виконані пункти і повинен запускатися без помилок зверху до низу",
+   "target": "transformers_demo.ipynb",
+   "source": "llm",
+   "n": 41
+  },
+  {
+   "id": "з.6.5",
+   "kind": "task",
+   "text": "Третій ноутбук (transformers_task.ipynb) має містити всі виконані пункти і повинен запускатися без помилок зверху до низу",
+   "target": "transformers_task.ipynb",
+   "source": "llm",
+   "n": 42
+  },
+  {
+   "id": "з.6.6",
+   "kind": "task",
+   "text": "Зберегти всі натренованих варіантів mini-GPT у окремих .pt файлів у папці models",
+   "target": "minigpt_v1.pt",
+   "source": "llm",
+   "n": 43
+  },
+  {
+   "id": "з.6.9",
+   "kind": "task",
+   "text": "Зберегти логи TensorBoard у папці runs/ з усіма прогонами (включаючи прогони mini-GPT та порівняння)",
+   "target": "",
+   "source": "llm",
+   "n": 44
+  },
+  {
+   "id": "з.6.10",
+   "kind": "task",
+   "text": "Зберегти таблицю результатів порівняння варіантів mini-GPT (val_loss) і моделей з розділу 5 у файлі results.csv",
+   "target": "results.csv",
+   "source": "llm",
+   "n": 45
+  },
+  {
+   "id": "з.6.11",
+   "kind": "report",
+   "text": "Структура файлів на репозиторії має бути точно дотримана, інакше лаба не зарахується",
+   "target": "",
+   "source": "llm",
+   "n": 46
+  },
+  {
+   "id": "п.1",
+   "kind": "question",
+   "text": "У розділі 2.1 демо тренер BPE отримує список окремих віршів, а не один склеєний рядок. Що б змінилось (і що б зламалось), якби ми передали один суцільний рядок?",
+   "target": "",
+   "source": "regex",
+   "n": 47
+  },
+  {
+   "id": "п.2",
+   "kind": "question",
+   "text": "З який етапів складається токенізація, поясніть сутність кожного з етапів (див. [туторіал по токенізації](https://huggingface.co/learn/llm-course/en/chapter6/8))",
+   "target": "",
+   "source": "regex",
+   "n": 48
+  },
+  {
+   "id": "п.2b",
+   "kind": "question",
+   "text": "Що таке `\"<unk>\", \"<eos>\"` в 2.1.?",
+   "target": "",
+   "source": "regex",
+   "n": 49
+  },
+  {
+   "id": "п.3",
+   "kind": "question",
+   "text": "Зменшіть `VOCAB_SIZE` (2.1) удвічі-втричі (наприклад з 16000 до 4000-6000) і перетренуйте BPE-токенізатор на тому самому корпусі. Порівняйте середню кількість токенів на вірш і частку `<unk>` до/після зміни. Поясніть, чому менший словник не підвищує `<unk>`, але впливає на довжину закодованих послід",
+   "target": "",
+   "source": "regex",
+   "n": 50
+  },
+  {
+   "id": "п.4",
+   "kind": "question",
+   "text": "У розділі 2.2 між віршами вставлено токен `<eos>`. Навіщо? Що конкретно піде не так під час тренування mini-GPT, якщо цей роздільник прибрати?",
+   "target": "",
+   "source": "regex",
+   "n": 51
+  },
+  {
+   "id": "п.5",
+   "kind": "question",
+   "text": "Який формат мають і що репрезентують елементи тензорів `train_data` & `val_data` у розділі 2.3?",
+   "target": "",
+   "source": "regex",
+   "n": 52
+  },
+  {
+   "id": "п.6",
+   "kind": "question",
+   "text": "Допишіть в 3.2. `assert` тест, який перевіряє відповідність частин випадкового батчу.",
+   "target": "",
+   "source": "regex",
+   "n": 53
+  },
+  {
+   "id": "п.7",
+   "kind": "question",
+   "text": "У 3.3 `causal_mask` — нижньотрикутна матриця одиниць. Чому саме нижньотрикутна, а не верхньотрикутна? Що б змінилося в поведінці моделі при генерації тексту, якби маски не було?",
+   "target": "",
+   "source": "regex",
+   "n": 54
+  },
+  {
+   "id": "п.8",
+   "kind": "question",
+   "text": "У 3.10 генерація бере чекпоінт із найкращим `val_loss`, а не останній. За яких умов ці два чекпоінти збігаються, а за яких — ні? Подивіться на свою криву навчання (3.9) і скажіть, який випадок у вас.",
+   "target": "",
+   "source": "regex",
+   "n": 55
+  },
+  {
+   "id": "п.10",
+   "kind": "question",
+   "text": "Зменшіть `EVAL_INTERVAL` у 5 разів (наприклад з 250 до 50) і повторно запустіть тренування. Чи стала крива навчання (3.9) помітно гладкішою/інформативнішою? Скільки додаткового часу це коштує (частіші виклики `estimate_loss()` на `EVAL_ITERS` батчах), і чи є сенс робити `EVAL_INTERVAL` ще меншим?",
+   "target": "",
+   "source": "regex",
+   "n": 56
+  },
+  {
+   "id": "п.11",
+   "kind": "question",
+   "text": "У 4.2 той самий промпт дає дуже різний текст при `temperature=0.2` і `temperature=1.4`. Поясніть математично, що робить `temperature` з логітами перед `softmax`, і чому при дуже високій температурі текст стає майже випадковим.",
+   "target": "",
+   "source": "regex",
+   "n": 57
+  },
+  {
+   "id": "п.12",
+   "kind": "question",
+   "text": "За що саме відповідає параметр `top_p`?",
+   "target": "",
+   "source": "regex",
+   "n": 58
+  },
+  {
+   "id": "п.13",
+   "kind": "question",
+   "text": "У 4.2 змініть налаштування `enable_thinking=False` на `True` запустіть повторно клітинку і прокоментуйте зміни у результаті виконання.",
+   "target": "",
+   "source": "regex",
+   "n": 59
+  }
+ ]
+}
